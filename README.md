@@ -1,5 +1,4 @@
 # VPC-Demo
-Simulated a Production Grade VPC, Subnet, igw, NAT and LB Setup and Deployed a Web in Private Instance.
 # Hosting a Highly Available Web Application in an AWS Private Subnet
 
 ## 1. Project Overview
@@ -103,3 +102,8 @@ Accessed the Application Load Balancer's DNS name / IP in a web browser, confirm
 ## 5. Key Takeaways & Troubleshooting Notes
 * **Why Private Subnets Matter:** Even without a public IP, placing an instance in a private subnet prevents accidental internet exposure at the routing level because there is no route to an Internet Gateway.
 * **Clean Terminal Commands:** Avoid copying commands directly from formatted documents when invisible UTF-8 characters (such as `\302\226`) may corrupt hostnames during SSH connections.
+
+
+#### Simulated a Production Grade VPC, Subnet, igw, NAT and LB Setup and Deployed a Web in Private Instance.
+
+
